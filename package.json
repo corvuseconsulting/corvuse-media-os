@@ -1,0 +1,32 @@
+{
+  "name": "corvuse-media-os",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TEST_WASM_DIR=node_modules/.pnpm/@next+swc-wasm-nodejs@15.5.15/node_modules/@next/swc-wasm-nodejs next dev",
+    "build": "NEXT_TEST_WASM_DIR=node_modules/.pnpm/@next+swc-wasm-nodejs@15.5.15/node_modules/@next/swc-wasm-nodejs next build",
+    "start": "NEXT_TEST_WASM_DIR=node_modules/.pnpm/@next+swc-wasm-nodejs@15.5.15/node_modules/@next/swc-wasm-nodejs next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.9.1",
+    "@tailwindcss/postcss": "^4.1.4",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.53.0",
+    "zod": "^3.24.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@next/swc-wasm-nodejs": "15.5.15",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3"
+  }
+}

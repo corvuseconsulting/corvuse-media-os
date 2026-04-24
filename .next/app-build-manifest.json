@@ -1,0 +1,92 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/app/_not-found/page-f6ce8cf06e842c84.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/css/3a84e15931bfffab.css",
+      "static/chunks/app/layout-f255644400ebc050.js"
+    ],
+    "/(dashboard)/layout": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/464-1ed67d1c4d50e979.js",
+      "static/chunks/app/(dashboard)/layout-4ad772d143501515.js"
+    ],
+    "/(dashboard)/revenue-engine/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/revenue-engine/page-06b625bffa39c4fe.js"
+    ],
+    "/(dashboard)/proof-engine/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/proof-engine/page-110e9accd3ef6dc6.js"
+    ],
+    "/(dashboard)/production-waterfall/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/production-waterfall/page-ace920c68fb023f5.js"
+    ],
+    "/(dashboard)/settings/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/settings/page-cf8b049b36cefec1.js"
+    ],
+    "/(dashboard)/founder-os/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/founder-os/page-148ee302336f5e5f.js"
+    ],
+    "/(dashboard)/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/464-1ed67d1c4d50e979.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/page-afb83e9dd857d477.js"
+    ],
+    "/(dashboard)/asset-lab/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/asset-lab/page-1778f7db9d875db2.js"
+    ],
+    "/(dashboard)/market-intelligence/page": [
+      "static/chunks/webpack-ce8fee935f3ef186.js",
+      "static/chunks/f1a862f6-7b085df75567be4a.js",
+      "static/chunks/338-0ec2b702cf949861.js",
+      "static/chunks/main-app-c4d6c638a3299d1e.js",
+      "static/chunks/339-111d302db59d5842.js",
+      "static/chunks/app/(dashboard)/market-intelligence/page-829858f433a0f8f9.js"
+    ]
+  }
+}

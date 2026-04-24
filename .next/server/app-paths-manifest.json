@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(dashboard)/revenue-engine/page": "app/(dashboard)/revenue-engine/page.js",
+  "/(dashboard)/proof-engine/page": "app/(dashboard)/proof-engine/page.js",
+  "/(dashboard)/production-waterfall/page": "app/(dashboard)/production-waterfall/page.js",
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js",
+  "/(dashboard)/founder-os/page": "app/(dashboard)/founder-os/page.js",
+  "/(dashboard)/page": "app/(dashboard)/page.js",
+  "/(dashboard)/asset-lab/page": "app/(dashboard)/asset-lab/page.js",
+  "/(dashboard)/market-intelligence/page": "app/(dashboard)/market-intelligence/page.js"
+}

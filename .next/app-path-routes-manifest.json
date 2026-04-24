@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/(dashboard)/revenue-engine/page": "/revenue-engine",
+  "/(dashboard)/proof-engine/page": "/proof-engine",
+  "/(dashboard)/production-waterfall/page": "/production-waterfall",
+  "/(dashboard)/settings/page": "/settings",
+  "/(dashboard)/founder-os/page": "/founder-os",
+  "/(dashboard)/page": "/",
+  "/(dashboard)/asset-lab/page": "/asset-lab",
+  "/(dashboard)/market-intelligence/page": "/market-intelligence"
+}
